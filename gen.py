@@ -36,7 +36,8 @@ for i in range(rows):
         "Protocol": protocol,
         "Port": port,
         "Packet Size": pkt_size,
-        "Info": f"{keyword} initiated"
+        "Info": f"{keyword} initiated",
+        "Ground_Truth": int(is_attack)
     }
     data.append(row)
 
